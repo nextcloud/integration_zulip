@@ -10,6 +10,7 @@ OC.L10N.register(
     "Edit" : "Bewerken",
     "Files" : "Bestanden",
     "Conversation" : "Gesprek",
+    "Topic" : "Onderwerp",
     "Type" : "Type",
     "Set expiration date" : "Instellen vervaldatum",
     "Comment" : "Notitie",
