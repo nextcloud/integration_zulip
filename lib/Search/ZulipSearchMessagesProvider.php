@@ -145,12 +145,12 @@ class ZulipSearchMessagesProvider implements IExternalProvider {
 	 */
 	protected function getSubline(array $entry): string {
 		if ($entry['type'] === 'stream') {
-			return $this->l10n->t('%s in #%s > %s at %s', [$entry['sender_full_name'], $entry['display_recipient'], $entry['subject'], $this->getFormattedDate($entry['timestamp'])]);
+			return $this->l10n->t('%1$s in #%2$s > %3$s at %4$s', [$entry['sender_full_name'], $entry['display_recipient'], $entry['subject'], $this->getFormattedDate($entry['timestamp'])]);
 		}
 
 		$recipients = array_map(fn (array $user): string => $user['full_name'], $entry['display_recipient']);
 		$displayRecipients = '@' . $recipients[0] . (count($recipients) > 1 ? ' (+' . strval(count($recipients) - 1) . ')' : '');
-		return $this->l10n->t('%s in %s at %s', [$entry['sender_full_name'], $displayRecipients, $this->getFormattedDate($entry['timestamp'])]);
+		return $this->l10n->t('%1$s in %2$s at %3$s', [$entry['sender_full_name'], $displayRecipients, $this->getFormattedDate($entry['timestamp'])]);
 	}
 
 	protected function getFormattedDate(int $timestamp): string {
