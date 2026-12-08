@@ -303,7 +303,8 @@ class ZulipAPIService {
 			'topic' => $topicName,
 			'content' => $message,
 		];
-		return $this->request($userId, 'messages', $params, 'POST');
+		$result = $this->request($userId, 'messages', $params, 'POST');
+		return is_array($result) ? $result : ['error' => 'Invalid response'];
 	}
 
 	/**
@@ -418,7 +419,7 @@ class ZulipAPIService {
 			$sendResult = $this->networkService->requestSendFile($userId, 'user_uploads', $file);
 
 			if (isset($sendResult['error'])) {
-				return (array)$sendResult;
+				return $sendResult;
 			}
 
 			$fileLink = rtrim($zulipUrl, '/') . $sendResult['uri'];
