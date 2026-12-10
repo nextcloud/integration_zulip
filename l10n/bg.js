@@ -20,6 +20,7 @@ OC.L10N.register(
     "Directories will be skipped, they can only be sent as links." : "Директориите ще бъдат пропуснати, те могат да се изпращат само като връзки.",
     "_Send file_::_Send files_" : ["Изпращане на файлове","Изпращане на файлове"],
     "_Send link_::_Send links_" : ["Изпращане на връзки","Изпращане на връзки"],
+    "Upload files" : "Качване на файлове",
     "Public links" : "Публични връзки",
     "Internal links (Only works for users with access to the files)" : "Вътрешни връзки (Работи само за потребители с достъп до файловете)"
 },

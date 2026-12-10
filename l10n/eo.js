@@ -5,6 +5,7 @@ OC.L10N.register(
     "Edit" : "Modifi",
     "Type" : "Tipo",
     "Set expiration date" : "Uzi limdaton",
-    "Comment" : "Komento"
+    "Comment" : "Komento",
+    "Upload files" : "Alŝuti dosierojn"
 },
 "nplurals=2; plural=(n != 1);");
