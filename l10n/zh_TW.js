@@ -10,8 +10,6 @@ OC.L10N.register(
     "Open Zulip feed" : "開啟 Zulip feed",
     "Direct message from {name}" : "來自 {name} 的直接訊息",
     "Zulip messages" : "Zulip 訊息",
-    "%s in #%s > %s at %s" : "%s 在 #%s > %s 於 %s",
-    "%s in %s at %s" : "%s 在 %s 於 %s",
     "Bad HTTP method" : "錯誤的 HTTP 方法",
     "Bad credentials" : "錯誤的憑證",
     "Connected accounts" : "已連結的帳號",

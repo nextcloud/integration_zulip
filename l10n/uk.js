@@ -2,8 +2,6 @@ OC.L10N.register(
     "integration_zulip",
     {
     "Zulip messages" : "Повідомлення Zulip",
-    "%s in #%s > %s at %s" : "%s в #%s &gt; %s в %s",
-    "%s in %s at %s" : "%s в %s в %s",
     "Bad HTTP method" : "Поганий метод HTTP",
     "Bad credentials" : "Погані дані авторизації",
     "Connected accounts" : "Підключені облікові записи",

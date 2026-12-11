@@ -8,8 +8,6 @@
     "Open Zulip feed" : "Oscail fotha Zulip",
     "Direct message from {name}" : "Teachtaireacht dhíreach ó {name}",
     "Zulip messages" : "Teachtaireachtaí Zulip",
-    "%s in #%s > %s at %s" : "%s i #%s > %s ag %s",
-    "%s in %s at %s" : "%s i %s ag %s",
     "Bad HTTP method" : "Droch-mhodh HTTP",
     "Bad credentials" : "Dintiúir dona",
     "Connected accounts" : "Cuntais nasctha",

@@ -10,8 +10,6 @@ OC.L10N.register(
     "Open Zulip feed" : "Άνοιγμα ροής Zulip",
     "Direct message from {name}" : "Άμεσο μήνυμα από {name}",
     "Zulip messages" : "Μηνύματα Zulip",
-    "%s in #%s > %s at %s" : "%s στο #%s > %s στις %s",
-    "%s in %s at %s" : "%s στο %s στις %s",
     "Bad HTTP method" : "Κακή μέθοδος HTTP",
     "Bad credentials" : "Εσφαλμένα διαπιστευτήρια",
     "Connected accounts" : "Συνδεδεμένοι λογαριασμοί",

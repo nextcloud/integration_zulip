@@ -2,8 +2,6 @@ OC.L10N.register(
     "integration_zulip",
     {
     "Zulip messages" : "Zulip ئۇچۇرلىرى",
-    "%s in #%s > %s at %s" : "%s نىڭ #%s > %s دىكى %s",
-    "%s in %s at %s" : "%s دىكى %s دىكى %s",
     "Bad HTTP method" : "ناچار HTTP ئۇسۇلى",
     "Bad credentials" : "ناچار كىنىشكا",
     "Connected accounts" : "ئۇلانغان ھېساباتلار",

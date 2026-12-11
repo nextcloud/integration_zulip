@@ -10,8 +10,6 @@ OC.L10N.register(
     "Open Zulip feed" : "Åbn feedet i Zulip",
     "Direct message from {name}" : "Direkte besked fra {name}",
     "Zulip messages" : "Beskeder i Zulip",
-    "%s in #%s > %s at %s" : "%s i #%s > %s, %s",
-    "%s in %s at %s" : "%s i %s, %s",
     "Bad HTTP method" : "Ugyldig HTTP-metode",
     "Bad credentials" : "Forkerte loginoplysninger",
     "Connected accounts" : "Forbundne konti",

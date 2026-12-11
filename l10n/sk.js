@@ -10,8 +10,6 @@ OC.L10N.register(
     "Open Zulip feed" : "Otvoriť kanál Zulip",
     "Direct message from {name}" : "Priama správa od {name}",
     "Zulip messages" : "Správy Zulip",
-    "%s in #%s > %s at %s" : "%s v #%s > %s o %s",
-    "%s in %s at %s" : "%s v %s o %s",
     "Bad HTTP method" : "Zlá metóda HTTP",
     "Bad credentials" : "Nesprávne prihlasovacie údaje",
     "Connected accounts" : "Prepojené účty",

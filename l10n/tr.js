@@ -10,8 +10,6 @@ OC.L10N.register(
     "Open Zulip feed" : "Zulip akışını aç",
     "Direct message from {name}" : "{name} kullanıcıdan doğrudan ileti",
     "Zulip messages" : "Zulip iletileri",
-    "%s in #%s > %s at %s" : "%s #%s > %s içinde %s zamanda",
-    "%s in %s at %s" : "%s, %s içinde %s zamanında",
     "Bad HTTP method" : "HTTP yöntemi hatalı",
     "Bad credentials" : "Kimlik doğrulama bilgileri hatalı",
     "Connected accounts" : "Bağlı hesaplar",

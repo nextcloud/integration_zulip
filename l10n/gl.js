@@ -3,8 +3,6 @@ OC.L10N.register(
     {
     "Zulip" : "Zulip",
     "Zulip messages" : "Mensaxes Zulip",
-    "%s in #%s > %s at %s" : "%s en #%s > %s ás %s",
-    "%s in %s at %s" : "%s en %s ás %s",
     "Bad HTTP method" : "Método HTTP incorrecto",
     "Bad credentials" : "Credenciais incorrectas",
     "Connected accounts" : "Contas conectadas",

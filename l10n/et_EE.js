@@ -10,8 +10,6 @@ OC.L10N.register(
     "Open Zulip feed" : "Ava Zulipi sisuvoog",
     "Direct message from {name}" : "Otsesõnum kasutajalt {name}",
     "Zulip messages" : "Zulipi sõnumid",
-    "%s in #%s > %s at %s" : "%s vestluses #%s > %s - %s",
-    "%s in %s at %s" : "%s vestluses %s - %s",
     "Bad HTTP method" : "Vigane HTTP-meetod",
     "Bad credentials" : "Vale kasutajanimi, salasõna või tunnusluba",
     "Connected accounts" : "Ühendatud kasutajakontod",

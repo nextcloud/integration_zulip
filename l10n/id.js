@@ -2,8 +2,6 @@ OC.L10N.register(
     "integration_zulip",
     {
     "Zulip messages" : "Pesan Zulip",
-    "%s in #%s > %s at %s" : "%s di #%s > %s pada %s",
-    "%s in %s at %s" : "%s di %s pada %s",
     "Bad HTTP method" : "Metode HTTP tidak benar",
     "Bad credentials" : "Kredensial tidak benar",
     "Connected accounts" : "Akun terhubung",

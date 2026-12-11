@@ -8,8 +8,6 @@
     "Open Zulip feed" : "فید زولیپ را باز کنید",
     "Direct message from {name}" : "پیام مستقیم از {name}",
     "Zulip messages" : "پیام‌های Zulip",
-    "%s in #%s > %s at %s" : "%s در #%s > %s در %s",
-    "%s in %s at %s" : "%s در %s در %s",
     "Bad HTTP method" : "روش HTTP بد",
     "Bad credentials" : "اعتبارنامه بد",
     "Connected accounts" : "حساب‌های متصل",

@@ -1,9 +1,14 @@
 OC.L10N.register(
     "integration_zulip",
     {
+    "Zulip" : "Zulip",
+    "No unread messages" : "لا توجد رسائل غير مقروءة",
+    "No recent messages" : "لا توجد رسائل حديثة",
+    "Failed to load messages" : "تعذّر تحميل الرسائل",
+    "Open Zulip inbox" : "فتح صندوق وارد Zulip",
+    "Open Zulip feed" : "فتح موجز Zulip",
+    "Direct message from {name}" : "رسالة مباشرة من {name}",
     "Zulip messages" : "رسائل Zulip",
-    "%s in #%s > %s at %s" : "%s في #%s > %s عند %s",
-    "%s in %s at %s" : "%s في %s عند %s",
     "Bad HTTP method" : "وظيفة HTTP  غير صحيحة",
     "Bad credentials" : "بيانات تسجيل الدخول غير صحيحة",
     "Connected accounts" : "حسابات مترابطة",

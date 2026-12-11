@@ -10,8 +10,6 @@ OC.L10N.register(
     "Open Zulip feed" : "Открыть ленту Zulip",
     "Direct message from {name}" : "Личное сообщение, отправитель: {name}",
     "Zulip messages" : "Сообщения Zulip",
-    "%s in #%s > %s at %s" : "%s в #%s > %s в %s",
-    "%s in %s at %s" : "%s в %s в %s",
     "Bad HTTP method" : "Неверный метод HTTP",
     "Bad credentials" : "Неверные учётные данные",
     "Connected accounts" : "Подключённые учётные записи",

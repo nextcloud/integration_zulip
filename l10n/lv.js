@@ -2,8 +2,6 @@ OC.L10N.register(
     "integration_zulip",
     {
     "Zulip messages" : "Zulip ziņojumi",
-    "%s in #%s > %s at %s" : "%s #%s > %s %s",
-    "%s in %s at %s" : "%s %s %s",
     "Bad HTTP method" : "Nederīgs HTTP pieprasījuma veids",
     "Bad credentials" : "Nederīgi pieteikšanās dati",
     "Connected accounts" : "Sasaistītie konti",

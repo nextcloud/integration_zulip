@@ -10,8 +10,6 @@ OC.L10N.register(
     "Open Zulip feed" : "Deschide fluxul Zulip",
     "Direct message from {name}" : "Mesaj direct de la {name}",
     "Zulip messages" : "Mesaje Zulip",
-    "%s in #%s > %s at %s" : "%s în #%s > %s la %s",
-    "%s in %s at %s" : "%s în %s la %s",
     "Bad HTTP method" : "Metodă HTTP greșită",
     "Bad credentials" : "Date de autentificare greșite",
     "Connected accounts" : "Conturi conectate",

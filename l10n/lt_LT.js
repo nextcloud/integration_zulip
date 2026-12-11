@@ -10,8 +10,6 @@ OC.L10N.register(
     "Open Zulip feed" : "Atidaryti „Zulip“ srautą",
     "Direct message from {name}" : "Tiesioginė žinutė nuo {name}",
     "Zulip messages" : "„Zulip“ žinutės",
-    "%s in #%s > %s at %s" : "%s - #%s > %s, %s",
-    "%s in %s at %s" : "%s - %s, %s",
     "Bad HTTP method" : "Blogas HTTP metodas",
     "Bad credentials" : "Blogi prisijungimo duomenys",
     "Connected accounts" : "Prijungtos paskyros",
