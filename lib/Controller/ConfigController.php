@@ -19,6 +19,7 @@ declare(strict_types=1);
 namespace OCA\Zulip\Controller;
 
 use OCA\Zulip\AppInfo\Application;
+use OCA\Zulip\AuditLog\Operation;
 use OCA\Zulip\Service\SecretService;
 use OCP\AppFramework\Controller;
 use OCP\AppFramework\Http;
@@ -26,6 +27,7 @@ use OCP\AppFramework\Http\Attribute\FrontpageRoute;
 use OCP\AppFramework\Http\Attribute\NoAdminRequired;
 use OCP\AppFramework\Http\Attribute\PasswordConfirmationRequired;
 use OCP\AppFramework\Http\DataResponse;
+use OCP\EventDispatcher\IEventDispatcher;
 use OCP\IConfig;
 use OCP\IRequest;
 use OCP\PreConditionNotMetException;
@@ -37,6 +39,7 @@ class ConfigController extends Controller {
 		IRequest $request,
 		private IConfig $config,
 		private SecretService $secretService,
+		private IEventDispatcher $eventDispatcher,
 		private ?string $userId,
 	) {
 		parent::__construct($appName, $request);
@@ -92,6 +95,11 @@ class ConfigController extends Controller {
 		foreach ($values as $key => $value) {
 			if ($key === 'api_key') {
 				$this->secretService->setEncryptedUserValue($this->userId, $key, $value);
+				$url = $this->config->getUserValue($this->userId, Application::APP_ID, 'url');
+				$event = $value === ''
+					? Operation::AccountDisconnected->event('Zulip account of user %s on %s was disconnected', ['userId' => $this->userId, 'url' => $url])
+					: Operation::AccountConnected->event('User %s connected Zulip account on %s', ['userId' => $this->userId, 'url' => $url]);
+				$this->eventDispatcher->dispatchTyped($event);
 			} else {
 				$this->config->setUserValue($this->userId, Application::APP_ID, $key, $value);
 			}
