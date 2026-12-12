@@ -8,6 +8,8 @@
     "Open Zulip feed" : "開啟 Zulip feed",
     "Direct message from {name}" : "來自 {name} 的直接訊息",
     "Zulip messages" : "Zulip 訊息",
+    "%1$s in #%2$s > %3$s at %4$s" : "%1$s 在 #%2$s > %3$s 於 %4$s",
+    "%1$s in %2$s at %3$s" : "%1$s 在 %2$s 於 %3$s",
     "Bad HTTP method" : "錯誤的 HTTP 方法",
     "Bad credentials" : "錯誤的憑證",
     "Connected accounts" : "已連結的帳號",

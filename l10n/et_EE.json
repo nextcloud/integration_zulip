@@ -8,6 +8,8 @@
     "Open Zulip feed" : "Ava Zulipi sisuvoog",
     "Direct message from {name}" : "Otsesõnum kasutajalt {name}",
     "Zulip messages" : "Zulipi sõnumid",
+    "%1$s in #%2$s > %3$s at %4$s" : "%1$s vestluses #%2$s > %3$s kell %4$s",
+    "%1$s in %2$s at %3$s" : "%1$s vestluses %2$s kell %3$s",
     "Bad HTTP method" : "Vigane HTTP-meetod",
     "Bad credentials" : "Vale kasutajanimi, salasõna või tunnusluba",
     "Connected accounts" : "Ühendatud kasutajakontod",
