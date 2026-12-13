@@ -8,6 +8,8 @@
     "Open Zulip feed" : "Öppna Zulip-flödet",
     "Direct message from {name}" : "Direktmeddelande från {name}",
     "Zulip messages" : "Zulip-meddelanden",
+    "%1$s in #%2$s > %3$s at %4$s" : "%1$s i #%2$s > %3$s den %4$s",
+    "%1$s in %2$s at %3$s" : "%1$s i %2$s den %3$s",
     "Bad HTTP method" : "Felaktig HTTP-metod",
     "Bad credentials" : "Ogiltiga inloggningsuppgifter",
     "Connected accounts" : "Anslutna konton",

@@ -8,6 +8,8 @@
     "Open Zulip feed" : "Открыть ленту Zulip",
     "Direct message from {name}" : "Личное сообщение, отправитель: {name}",
     "Zulip messages" : "Сообщения Zulip",
+    "%1$s in #%2$s > %3$s at %4$s" : "%1$s в #%2$s > %3$s, %4$s",
+    "%1$s in %2$s at %3$s" : "%1$s в %2$s, %3$s",
     "Bad HTTP method" : "Неверный метод HTTP",
     "Bad credentials" : "Неверные учётные данные",
     "Connected accounts" : "Подключённые учётные записи",
