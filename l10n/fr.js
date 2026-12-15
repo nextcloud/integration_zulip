@@ -10,6 +10,8 @@ OC.L10N.register(
     "Open Zulip feed" : "Ouvrir le fil",
     "Direct message from {name}" : "Message direct de {name}",
     "Zulip messages" : "Messages Zulip",
+    "%1$s in #%2$s > %3$s at %4$s" : "%1$s dans #%2$s > %3$s le %4$s",
+    "%1$s in %2$s at %3$s" : "%1$s dans %2$s le %3$s",
     "Bad HTTP method" : "Mauvaise méthode HTTP",
     "Bad credentials" : "Identifiants incorrects",
     "Connected accounts" : "Comptes connectés",
