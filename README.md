@@ -21,6 +21,15 @@ The context menu to send a file can be accessed
 by right clicking on the file/folder to be shared
 or selecting them and clicking on the "Actions" button.
 
+## Audit log
+
+With the `admin_audit` app enabled, the following actions are written to the audit log. API keys are never logged.
+
+| Operation | Logged when |
+| --- | --- |
+| `integration_zulip.account.connected` | A user saved their Zulip API key. The Zulip server URL is logged. |
+| `integration_zulip.account.disconnected` | A user removed their Zulip API key. The Zulip server URL is logged. |
+
 ## 🖼️ Screenshots
 
 ![Files plugin](img/screenshot1.png)
