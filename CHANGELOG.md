@@ -7,6 +7,21 @@ and this project adheres to [Semantic Versioning](http://semver.org/).
 
 ## [Unreleased]
 
+## [2.4.0] - 2026-12-17
+
+### Added
+
+- Log account connections and disconnections to the admin audit log. [#174](https://github.com/nextcloud/integration_zulip/pull/174) @AndyScherzinger
+- Add release relay CI workflow job. [#165](https://github.com/nextcloud/integration_zulip/pull/165) @AndyScherzinger
+
+### Changed
+
+- Support Nextcloud 36 (`max-version` bumped to 36), update dependencies (including Psalm 7), and update workflows. [#173](https://github.com/nextcloud/integration_zulip/pull/173) @lukasdotcom
+
+### Fixed
+
+- Use positional placeholders in translatable strings with multiple `%s`. [#169](https://github.com/nextcloud/integration_zulip/pull/169) @rakekniven
+
 ## [2.3.0] - 2026-06-22
 
 ### Added
@@ -157,7 +172,8 @@ and this project adheres to [Semantic Versioning](http://semver.org/).
 
 - Upload selected Nextcloud files to configured Zulip instance.
 
-[Unreleased]: https://github.com/nextcloud/integration_zulip/compare/v2.3.0...HEAD
+[Unreleased]: https://github.com/nextcloud/integration_zulip/compare/v2.4.0...HEAD
+[2.4.0]: https://github.com/nextcloud/integration_zulip/releases/tag/v2.4.0
 [2.3.0]: https://github.com/nextcloud/integration_zulip/releases/tag/v2.3.0
 [2.2.0]: https://github.com/nextcloud/integration_zulip/releases/tag/v2.2.0
 [2.1.0]: https://github.com/nextcloud/integration_zulip/releases/tag/v2.1.0
