@@ -14,6 +14,7 @@ OC.L10N.register(
     "Edit" : "Editatu",
     "Files" : "Fitxategiak",
     "Conversation" : "Elkarrizketa",
+    "Topic" : "Gaia",
     "Type" : "Mota",
     "Set expiration date" : "Ezarri iraungitze-data",
     "Expires on" : "Iraungitze-data",

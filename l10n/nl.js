@@ -33,7 +33,7 @@ OC.L10N.register(
     "Zulip API key" : "API-sleutel voor Zulip",
     "Add file action to send files to Zulip" : "Bestandsactie toevoegen om bestanden naar Zulip te verzenden",
     "Enable searching for messages" : "Zoeken naar berichten inschakelen",
-    "Show only unread messages in dashboard widget" : "Alleen ongelezen berichten tonen in de dashboardwidget",
+    "Show only unread messages in dashboard widget" : "Alleen ongelezen berichten weergeven in de dashboardwidget",
     "password" : "wachtwoord",
     "Message to send with the files" : "Bericht om met de bestanden mee te sturen",
     "View only" : "Alleen bekijken",

@@ -8,6 +8,8 @@
     "Open Zulip feed" : "Abrir o feed do Zulip",
     "Direct message from {name}" : "Mensagem direta de {name}",
     "Zulip messages" : "Mensagens Zulip",
+    "%1$s in #%2$s > %3$s at %4$s" : "%1$s em #%2$s > %3$s em %4$s",
+    "%1$s in %2$s at %3$s" : "%1$s em %2$s em %3$s",
     "Bad HTTP method" : "Método HTTP incorreto",
     "Bad credentials" : "Credenciais inválidas",
     "Connected accounts" : "Contas conectadas",
