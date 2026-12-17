@@ -27,6 +27,8 @@ import ZulipIcon from '../img/app-dark.svg'
 
 import { getCSPNonce } from '@nextcloud/auth'
 
+import '@nextcloud/dialogs/style.css'
+
 __webpack_nonce__ = getCSPNonce() // eslint-disable-line
 __webpack_public_path__ = linkTo('integration_zulip', 'js/') // eslint-disable-line
 
