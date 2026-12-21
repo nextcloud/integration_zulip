@@ -10,6 +10,8 @@ OC.L10N.register(
     "Open Zulip feed" : "فید زولیپ را باز کنید",
     "Direct message from {name}" : "پیام مستقیم از {name}",
     "Zulip messages" : "پیام‌های Zulip",
+    "%1$s in #%2$s > %3$s at %4$s" : "%1$s در #%2$s > %3$s در %4$s",
+    "%1$s in %2$s at %3$s" : "%1$s در %2$s در %3$s",
     "Bad HTTP method" : "روش HTTP بد",
     "Bad credentials" : "اعتبارنامه بد",
     "Connected accounts" : "حساب‌های متصل",

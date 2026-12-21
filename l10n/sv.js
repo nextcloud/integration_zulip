@@ -4,7 +4,7 @@ OC.L10N.register(
     "Zulip" : "Zulip",
     "Connect your Zulip account in the settings" : "Anslut ditt Zulip-konto i inställningarna",
     "No unread messages" : "Inga olästa meddelanden",
-    "No recent messages" : "Inga senaste meddelanden",
+    "No recent messages" : "Inga nya meddelanden",
     "Failed to load messages" : "Det gick inte att läsa in meddelanden",
     "Open Zulip inbox" : "Öppna Zulip-inkorgen",
     "Open Zulip feed" : "Öppna Zulip-flödet",
