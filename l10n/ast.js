@@ -7,6 +7,7 @@ OC.L10N.register(
     "Files" : "Ficheros",
     "Type" : "Tipu",
     "Set expiration date" : "Afitar la data de caducidá",
-    "Comment" : "Comentariu"
+    "Comment" : "Comentariu",
+    "Upload files" : "Xubir ficheros"
 },
 "nplurals=2; plural=(n != 1);");

@@ -4,6 +4,7 @@
     "Files" : "Dateien",
     "Type" : "Typ",
     "Set expiration date" : "Verfallsdatum setzen",
-    "Comment" : "Kommentar"
+    "Comment" : "Kommentar",
+    "Upload files" : "Fichieren eroplueden"
 },"pluralForm" :"nplurals=2; plural=(n != 1);"
 }
