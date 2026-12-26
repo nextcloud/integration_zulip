@@ -4,6 +4,8 @@ OC.L10N.register(
     "Cancel" : "Cancel",
     "Edit" : "Sunting",
     "Files" : "Fail-fail",
-    "Type" : "Jenis"
+    "Type" : "Jenis",
+    "Set expiration date" : "Tetapkan tarikh tamat tempoh",
+    "Upload files" : "Muat naik fail"
 },
 "nplurals=1; plural=0;");

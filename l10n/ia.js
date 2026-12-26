@@ -5,6 +5,7 @@ OC.L10N.register(
     "Edit" : "Modificar",
     "Type" : "Typo",
     "Set expiration date" : "Assignar data de expiration",
-    "Comment" : "Commentario"
+    "Comment" : "Commentario",
+    "Upload files" : "Incarga files"
 },
 "nplurals=2; plural=(n != 1);");

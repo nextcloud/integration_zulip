@@ -4,6 +4,7 @@ OC.L10N.register(
     "Cancel" : "Cancel",
     "Files" : "Lêer ",
     "Set expiration date" : "Stel vervaldatum",
-    "Comment" : "Kommentaar"
+    "Comment" : "Kommentaar",
+    "Upload files" : "Laai lêers op"
 },
 "nplurals=2; plural=(n != 1);");
