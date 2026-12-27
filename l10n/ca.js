@@ -36,7 +36,7 @@ OC.L10N.register(
     "Show only unread messages in dashboard widget" : "Mostra només els missatges no llegits al giny del tauler de control",
     "password" : "contrasenya",
     "Message to send with the files" : "Missatge per enviar amb els fitxers",
-    "View only" : "Només visualitació",
+    "View only" : "Només visualització",
     "Edit" : "Edició",
     "Failed to load Zulip channels" : "No s'han pogut carregar els canals de Zulip",
     "Failed to load Zulip topics" : "No s'han pogut carregar els temes de Zulip",
