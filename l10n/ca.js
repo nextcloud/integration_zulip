@@ -31,7 +31,7 @@ OC.L10N.register(
     "Zulip instance address" : "Adreça de la instància de Zulip",
     "Zulip account email" : "Correu electrònic del compte de Zulip",
     "Zulip API key" : "Clau de l'API de Zulip",
-    "Add file action to send files to Zulip" : "Afegeix una acció de fitxer per enviar fitxers a Zulip",
+    "Add file action to send files to Zulip" : "Afegeix una acció de fitxer per a enviar fitxers a Zulip",
     "Enable searching for messages" : "Habilita la cerca de missatges",
     "Show only unread messages in dashboard widget" : "Mostra només els missatges no llegits al giny del tauler de control",
     "password" : "contrasenya",
